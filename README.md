@@ -1,20 +1,10 @@
 <p align="center">
-  <img src="assets/angelo-cockpit.png" width="100%" alt="Angelo and Nono in a cozy pixel-art spaceship cockpit, with a Snoopy mug and Angelo's World on the laptop.">
+  <img src="assets/angelo-cockpit.png" width="100%" alt="Angelo and Nono in a cozy pixel-art spaceship cockpit, with a Snoopy mug and Angelo's World on the laptop."><br>
+  <picture>
+    <source media="(max-width: 660px)" srcset="assets/hello-small.svg">
+    <img src="assets/hello.svg" width="100%" alt="Hi, I'm Angelo. Forever a beginner. I like making things for the people I love — and sometimes just to see if I can. A small idea, an old computer, or a game I wanted to play. That's usually where it starts. Little things I'm making">
+  </picture>
 </p>
-
-<h1 align="center">Hi, I'm Angelo</h1>
-
-<h3 align="center"><samp>Forever a beginner.</samp></h3>
-
-<p align="center">
-  I like making things for the people I love — and sometimes just to see if I can.<br>
-  A small idea, an old computer, or a game I wanted to play.<br>
-  That's usually where it starts.
-</p>
-
-<br>
-
-<h3 align="center"><samp>Little things I'm making</samp></h3>
 
 <table>
   <tr>
