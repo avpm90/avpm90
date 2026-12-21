@@ -62,7 +62,7 @@
 <p align="center"><picture><source media="(max-width: 660px)" srcset="assets/about-small.svg"><img width="100%" src="assets/about.svg" alt="A little more about me · Star Wars · Studio Ghibli · Pokémon · Magic · The Lord of the Rings · Queen, David Bowie &amp; mint chocolate ice cream."></picture></p>
 
 <p align="center">
-  <img src="assets/angelo-heart.gif" width="84" alt="An animated Angelo making a heart with his hands.">
+  <img src="assets/angelo-heart.gif" width="144" alt="An animated Angelo making a heart with his hands.">
   <br>
-  <sub>Still learning. Usually with another idea in mind.</sub>
+  Still learning. Usually with another idea in mind.
 </p>
