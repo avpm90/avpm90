@@ -51,6 +51,15 @@
 
 <br>
 
+<h3 align="center"><samp>Ironhack, revisited</samp></h3>
+
+<p align="center">
+  <strong><a href="https://avpm90.github.io/dark_stories_game/">Play Dark Stories</a></strong> · Three mysteries. One wrong answer ends the game.<br>
+  <strong><a href="https://avpm90.github.io/where-to-go/">Explore Where to Go?</a></strong> · Pick a city and follow four clues on a fictional day trip.
+</p>
+
+<br>
+
 <h3 align="center"><samp>Learning &amp; building with</samp></h3>
 
 <p align="center">
