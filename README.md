@@ -19,34 +19,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://avpm90.github.io/angelos-world/"><img src="assets/angelos-world.png" width="100%" alt="Visit Angelo’s World — a bird’s-eye view of the town"></a>
+      <p><strong><a href="https://avpm90.github.io/angelos-world/">Angelo’s World</a></strong><br>
+      A little 3D world to wander through, starting in my hometown of Barueri.</p>
+      <a href="https://avpm90.github.io/angelos-world/">Explore the town →</a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://avpm90.github.io/nono-room/"><img src="assets/nono-room.png" width="100%" alt="Open Nono’s Room — our blue plush in a lantern-lit attic"></a>
       <p><strong><a href="https://avpm90.github.io/nono-room/">Nono’s Room</a></strong><br>
       A peek at the games and apps I make for my family, starring our little blue plush.</p>
       <a href="https://avpm90.github.io/nono-room/#shelf">Browse the collection →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p><strong>Home lab</strong><br>
       Old computers finding new jobs as a home server and living-room media center.</p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Angelo's World</strong><br>
-      A little 3D world to wander through, built with code and a lot of curiosity.</p>
-    </td>
     <td width="50%" valign="top">
       <p><strong>Woodpecker Madeiras</strong><br>
       A website and visual identity for my dad's lumberyard.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>Arcane Planebound</strong><br>
-      Maps, creatures, and a retro action RPG I'm making in Godot.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>Eldmere</strong><br>
-      A solo card game for tinkering with stories and different ways to play.</p>
     </td>
   </tr>
 </table>
