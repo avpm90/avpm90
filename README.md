@@ -55,7 +55,8 @@
 
 <p align="center">
   <strong><a href="https://avpm90.github.io/dark_stories_game/">Play Dark Stories</a></strong> · Three mysteries. One wrong answer ends the game.<br>
-  <strong><a href="https://avpm90.github.io/where-to-go/">Explore Where to Go?</a></strong> · Pick a city and follow four clues on a fictional day trip.
+  <strong><a href="https://avpm90.github.io/where-to-go/">Explore Where to Go?</a></strong> · Pick a city and follow four clues on a fictional day trip.<br>
+  <strong><a href="https://avpm90.github.io/projeto-party/">Open my BDAY invitation</a></strong> · Pick a costume and get a ticket to my space disco.
 </p>
 
 <br>
