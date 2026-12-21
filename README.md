@@ -18,18 +18,26 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://avpm90.github.io/angelos-world/"><img src="assets/angelos-world.png" width="100%" alt="Visit Angelo’s World — a bird’s-eye view of the town"></a>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://avpm90.github.io/angelos-world/"><img src="assets/angelos-world.png" width="78%" alt="Visit Angelo’s World — a bird’s-eye view of the town"></a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://avpm90.github.io/nono-room/"><img src="assets/nono-room.png" width="100%" alt="Open Nono’s Room — our blue plush in a lantern-lit attic"></a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <p><strong><a href="https://avpm90.github.io/angelos-world/">Angelo’s World</a></strong><br>
       A little 3D world to wander through, starting in my hometown of Barueri.</p>
-      <a href="https://avpm90.github.io/angelos-world/">Explore the town →</a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://avpm90.github.io/nono-room/"><img src="assets/nono-room.png" width="100%" alt="Open Nono’s Room — our blue plush in a lantern-lit attic"></a>
+    <td valign="top">
       <p><strong><a href="https://avpm90.github.io/nono-room/">Nono’s Room</a></strong><br>
       A peek at the games and apps I make for my family, starring our little blue plush.</p>
-      <a href="https://avpm90.github.io/nono-room/#shelf">Browse the collection →</a>
     </td>
+  </tr>
+  <tr>
+    <td><a href="https://avpm90.github.io/angelos-world/">Explore the town →</a></td>
+    <td><a href="https://avpm90.github.io/nono-room/#shelf">Browse the collection →</a></td>
   </tr>
   <tr>
     <td width="50%" valign="top">
@@ -42,6 +50,13 @@
     </td>
   </tr>
 </table>
+
+<details>
+  <summary><strong>Inside Nono’s Room · Nono Cards, Nonotion &amp; Nono News</strong></summary>
+  <p><a href="https://avpm90.github.io/nono-room/#cards"><img width="100%" src="https://raw.githubusercontent.com/avpm90/nono-room/main/covers/nono-cards-preview.png" alt="Nono Cards — a virtual card table for friends"></a></p>
+  <p><a href="https://avpm90.github.io/nono-room/#notes"><img width="100%" src="https://raw.githubusercontent.com/avpm90/nono-room/main/covers/nonotion-preview.png" alt="Nonotion — notes, sketches and daily tasks"></a></p>
+  <p><a href="https://avpm90.github.io/nono-room/#news"><img width="100%" src="https://raw.githubusercontent.com/avpm90/nono-room/main/covers/nono-news-preview.png" alt="Nono News — a morning digest"></a></p>
+</details>
 
 <br>
 
