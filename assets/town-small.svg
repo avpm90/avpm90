@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="89" viewBox="0 0 344 89">
+  <title>Explore Where to Go? · Pick a city and follow four clues on a fictional day trip.</title>
+<defs><radialGradient id="sky" r="55%"><stop stop-color="#19192e"/><stop offset="1" stop-color="#0d1117"/></radialGradient></defs>
+<rect width="100%" height="100%" fill="url(#sky)"/>
+<g transform="translate(6 24) scale(2.3)"><circle cx="8" cy="8" r="6.8" fill="#193350" stroke="#73cfdd"/><path fill="#7cdaec" d="M12.8 3.2 9.5 9.5 3.2 12.8 6.5 6.5z"/><path fill="#ffbc89" d="M12.8 3.2 9.5 9.5 6.5 6.5z"/><circle cx="8" cy="8" r="1" fill="#fff3d3"/></g>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#d2d5e2"><text x="51" y="28" font-size="16" fill="#ffcb89" font-weight="600">Explore Where to Go?</text><text x="51" y="49" font-size="13.5" >Pick a city and follow four clues</text><text x="51" y="67" font-size="13.5" >on a fictional day trip.</text></g><path d="M317 23h16m-6-6 6 6-6 6" fill="none" stroke="#b5b0dd" stroke-width="1.7"/><path d="M6 88h332" stroke="#24253b"/>
+</svg>

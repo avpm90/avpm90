@@ -48,34 +48,18 @@
   <p><a href="https://avpm90.github.io/nono-room/#news"><img width="100%" src="https://raw.githubusercontent.com/avpm90/nono-room/main/covers/nono-news-preview.png" alt="Nono News — a morning digest"></a></p>
 </details>
 
-<br>
+<p align="center"><picture><source media="(max-width: 660px)" srcset="assets/ironhack-small.svg"><img width="100%" src="assets/ironhack.svg" alt="Ironhack, revisited"></picture><br>
+<a href="https://avpm90.github.io/dark_stories_game/"><picture><source media="(max-width: 660px)" srcset="assets/stories-small.svg"><img width="100%" src="assets/stories.svg" alt="Play Dark Stories · Three mysteries. One wrong answer ends the game."></picture></a><br>
+<a href="https://avpm90.github.io/where-to-go/"><picture><source media="(max-width: 660px)" srcset="assets/town-small.svg"><img width="100%" src="assets/town.svg" alt="Explore Where to Go? · Pick a city and follow four clues on a fictional day trip."></picture></a><br>
+<a href="https://avpm90.github.io/projeto-party/"><picture><source media="(max-width: 660px)" srcset="assets/party-small.svg"><img width="100%" src="assets/party.svg" alt="Open my BDAY invitation · Pick a costume and get a ticket to my space disco."></picture></a></p>
 
-<h3 align="center"><samp>Ironhack, revisited</samp></h3>
-
-<p align="center">
-  <strong><a href="https://avpm90.github.io/dark_stories_game/">Play Dark Stories</a></strong> · Three mysteries. One wrong answer ends the game.<br>
-  <strong><a href="https://avpm90.github.io/where-to-go/">Explore Where to Go?</a></strong> · Pick a city and follow four clues on a fictional day trip.<br>
-  <strong><a href="https://avpm90.github.io/projeto-party/">Open my BDAY invitation</a></strong> · Pick a costume and get a ticket to my space disco.
-</p>
-
-<br>
-
-<h3 align="center"><samp>Learning &amp; building with</samp></h3>
+<p align="center"><picture><source media="(max-width: 660px)" srcset="assets/learning-small.svg"><img width="100%" src="assets/learning.svg" alt="Learning &amp; building with · Learning as I go, one project at a time."></picture></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,vue,nodejs,kotlin,rust,tauri,py,godot,postgres,linux,cloudflare&amp;perline=6&amp;theme=dark" width="320" alt="TypeScript, JavaScript, Vue, Node.js, Kotlin, Rust, Tauri, Python, Godot, PostgreSQL, Linux and Cloudflare" title="TypeScript · JavaScript · Vue · Node.js · Kotlin · Rust · Tauri · Python · Godot · PostgreSQL · Linux · Cloudflare">
 </p>
 
-<p align="center"><sub>Learning as I go, one project at a time.</sub></p>
-
-<br>
-
-<h3 align="center"><samp>A little more about me</samp></h3>
-
-<p align="center">
-  Star Wars · Studio Ghibli · Pokémon · Magic · The Lord of the Rings<br>
-  Queen, David Bowie &amp; mint chocolate ice cream.
-</p>
+<p align="center"><picture><source media="(max-width: 660px)" srcset="assets/about-small.svg"><img width="100%" src="assets/about.svg" alt="A little more about me · Star Wars · Studio Ghibli · Pokémon · Magic · The Lord of the Rings · Queen, David Bowie &amp; mint chocolate ice cream."></picture></p>
 
 <p align="center">
   <img src="assets/angelo-heart.gif" width="84" alt="An animated Angelo making a heart with his hands.">
