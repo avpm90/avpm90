@@ -19,8 +19,10 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><strong>Nono</strong><br>
-      Apps and games for my family, with our little blue plush mascot at the heart of it.</p>
+      <a href="https://avpm90.github.io/nono-room/"><img src="assets/nono-room.png" width="100%" alt="Open Nono’s Room — our blue plush in a lantern-lit attic"></a>
+      <p><strong><a href="https://avpm90.github.io/nono-room/">Nono’s Room</a></strong><br>
+      A peek at the games and apps I make for my family, starring our little blue plush.</p>
+      <a href="https://avpm90.github.io/nono-room/#shelf">Browse the collection →</a>
     </td>
     <td width="50%" valign="top">
       <p><strong>Home lab</strong><br>
