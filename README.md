@@ -1,34 +1,72 @@
-<p>
+<p align="center">
   <img src="assets/angelo-cockpit.png" width="100%" alt="Angelo and Nono in a cozy pixel-art spaceship cockpit, with a Snoopy mug and Angelo's World on the laptop.">
 </p>
 
-# Hi, I'm Angelo
+<h1 align="center">Hi, I'm Angelo</h1>
 
-**Forever a beginner.**
+<h3 align="center"><samp>Forever a beginner.</samp></h3>
 
-I like making things for the people I love — and sometimes just to see if I can.
-A lot of what you'll find here started with a small idea, an old computer, or a game I wanted to play.
+<p align="center">
+  I like making things for the people I love — and sometimes just to see if I can.<br>
+  A small idea, an old computer, or a game I wanted to play.<br>
+  That's usually where it starts.
+</p>
 
-### Things I'm making
+<br>
 
-- **Nono** — apps and games for my family, named after our blue plush mascot.
-- **Home lab** — giving old computers another life around the house.
-- **Angelo's World** — a little 3D world built with code.
-- **Arcane Planebound** — a retro action RPG in Godot.
-- **Eldmere** — a solo card game.
-- **Woodpecker Madeiras** — a website and visual identity for my dad's lumberyard.
+<h3 align="center"><samp>Little things I'm making</samp></h3>
 
-<details>
-  <summary>Some of the tools I'm learning and using</summary>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Nono</strong><br>
+      Apps and games for my family, with our little blue plush mascot at the heart of it.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Home lab</strong><br>
+      Old computers finding new jobs as a home server and living-room media center.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Angelo's World</strong><br>
+      A little 3D world to wander through, built with code and a lot of curiosity.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Woodpecker Madeiras</strong><br>
+      A website and visual identity for my dad's lumberyard.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Arcane Planebound</strong><br>
+      Maps, creatures, and a retro action RPG I'm making in Godot.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Eldmere</strong><br>
+      A solo card game for tinkering with stories and different ways to play.</p>
+    </td>
+  </tr>
+</table>
 
-TypeScript · JavaScript · Vue 3 · Node.js · Kotlin · Rust / Tauri · Python · Godot · PostgreSQL · Linux · Cloudflare
+<br>
 
-</details>
+<h3 align="center"><samp>Learning &amp; building with</samp></h3>
 
-### A little more about me
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,vue,nodejs,kotlin,rust,tauri,py,godot,postgres,linux,cloudflare&amp;perline=6&amp;theme=dark" width="320" alt="TypeScript, JavaScript, Vue, Node.js, Kotlin, Rust, Tauri, Python, Godot, PostgreSQL, Linux and Cloudflare" title="TypeScript · JavaScript · Vue · Node.js · Kotlin · Rust · Tauri · Python · Godot · PostgreSQL · Linux · Cloudflare">
+</p>
 
-Star Wars, Studio Ghibli, Pokémon, Magic, and The Lord of the Rings tend to find their way into the things I make.
-Queen, David Bowie, and mint chocolate ice cream are also very much part of the picture.
+<p align="center"><sub>Learning as I go, one project at a time.</sub></p>
+
+<br>
+
+<h3 align="center"><samp>A little more about me</samp></h3>
+
+<p align="center">
+  Star Wars · Studio Ghibli · Pokémon · Magic · The Lord of the Rings<br>
+  Queen, David Bowie &amp; mint chocolate ice cream.
+</p>
 
 <p align="center">
   <img src="assets/angelo-heart.gif" width="84" alt="An animated Angelo making a heart with his hands.">
